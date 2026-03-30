@@ -69,7 +69,7 @@ export default function LandingPage() {
           href: "#contact",
         },
       ]}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BesY6UR9dwLGckcf40qrLuqaea/a-professional-and-clean-photograph-of-a-1774860992736-de2c2277.png"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BesY6UR9dwLGckcf40qrLuqaea/a-professional-and-clean-photograph-of-a-1774860992736-de2c2277.png?_wi=1"
       mediaAnimation="slide-up"
       avatars={[
         {
@@ -130,7 +130,7 @@ export default function LandingPage() {
           description: "24/7 kesintisiz acil müdahale hizmeti.",
           bentoComponent: "reveal-icon",
           icon: Activity,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BesY6UR9dwLGckcf40qrLuqaea/a-professional-and-clean-photograph-of-a-1774860992736-de2c2277.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BesY6UR9dwLGckcf40qrLuqaea/a-professional-and-clean-photograph-of-a-1774860992736-de2c2277.png?_wi=2",
           imageAlt: "A professional and clean photograph of a modern hospital entrance in Istanbul, featuring natural sun",
         },
         {
